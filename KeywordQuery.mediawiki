@@ -1,6 +1,7 @@
 '''JSON Object'''
 
-String '''site''' ''URL of search page''
+String '''site'''
+''URL of search page''
 
 String '''keywords'''
 
