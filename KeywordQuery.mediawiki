@@ -1,0 +1,7 @@
+'''JSON Object'''
+
+String '''site''' ''URL of search page''
+
+String '''keywords'''
+
+String[] '''urlWhitelist'''
