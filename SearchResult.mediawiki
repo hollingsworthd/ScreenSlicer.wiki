@@ -1,5 +1,6 @@
 '''JSON Object'''
 {|
+!Type!!Name!!Description
 |-|String||'''url'''||URL of the result||-
 |-|String||'''title'''||Title of the result as it appears on the search page||-
 |-|String||'''summary'''||Summary of the result as it appears on the search page||-
