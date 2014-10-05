@@ -10,8 +10,6 @@ _These instructions assume installation on Ubuntu 14.04._
 
 `iptables -A INPUT -p tcp -m tcp --dport 8888 -j ACCEPT`
 
-`iptables -A INPUT -p tcp -m tcp --dport 9000 -j ACCEPT`
-
 `Xvfb :10 -ac -screen 0 1366x768x24 &`
 
 `export DISPLAY=:10`
