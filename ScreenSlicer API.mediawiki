@@ -2,7 +2,7 @@ ScreenSlicer's Java API is com.screenslicer.api.webapp.ScreenSlicer.
 
 ScreenSlicer's JSON API runs on 127.0.0.1:8887. It's only accessibly to the localhost, so it has no authentication.
 
-** Methods
+*Methods*
 
 POST http://127.0.0.1:8887/screenslicer/query-keyword
 * Request JSON: KeywordQuery
