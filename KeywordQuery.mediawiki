@@ -1,5 +1,6 @@
 '''JSON Object'''
 {|
+!Type!!Name!!Description
 |-|String||'''site'''||URL of search page||-
 |-|String||'''keywords'''||Text to enter into search box||-
 |-|String[]||'''urlWhitelist'''||Substrings that URLs of results must contain||-
