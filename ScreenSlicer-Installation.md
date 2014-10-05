@@ -1,10 +1,17 @@
 These instructions assume installation on Linux (tested on Ubuntu 14.04).
 
 From the ScreenSlicer directory, run the following commands (or add them to rc.local or a startup script)
+
 `iptables -A INPUT -p tcp -m tcp --dport 8000 -j ACCEPT`
+
 `iptables -A INPUT -p tcp -m tcp --dport 8888 -j ACCEPT`
+
 `iptables -A INPUT -p tcp -m tcp --dport 9000 -j ACCEPT`
+
 `Xvfb :10 -ac -screen 0 1366x768x24 &`
+
 `export DISPLAY=:10`
+
 `java -server -XX:+AggressiveOpts -Xmx1536m -Xms192m -XX:MinHeapFreeRatio=10 -XX:MaxHeapFreeRatio=33 -XX:MaxDirectMemorySize=192m -XX:MaxPermSize=192m -XX:+UseSerialGC -jar core.jar &`
+
 `java -server -XX:+AggressiveOpts -Xmx1536m -Xms192m -XX:MinHeapFreeRatio=10 -XX:MaxHeapFreeRatio=33 -XX:MaxDirectMemorySize=192m -XX:MaxPermSize=192m -XX:+UseSerialGC -jar driver.jar &`
