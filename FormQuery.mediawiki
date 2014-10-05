@@ -1,0 +1,24 @@
+'''JSON Object'''
+{|
+!Type!!Name!!Description
+|-|String||'''site'''||URL of search page||-
+|-|String||'''keywords'''||Text to enter into search box||-
+|-|String[]||'''urlWhitelist'''||Substrings that URLs of results must contain||-
+|-|String[]||'''urlPatterns'''||Regular expressions that URLs of results must match||-
+|-|Boolean||'''proactiveUrlFiltering'''||Whether to apply the urlWhitelist and urlPatterns before analyzing the page to extract results. This generally produces a more accurate extraction.||-
+|-|[[UrlTransform]][]||'''urlTransforms'''||Converts result URLs to another format, based on regular expressions.||-
+|-|Integer||'''pages'''||Maximum number of search pages to extract, unless the results maximum has already been reached. Defaults to 1. Set to 0 or less to disable this maximum.||-
+|-|Integer||'''results'''||Maximum number of results to extract, unless the pages maximum has already been reached. Defaults to 0. Set to 0 or less to disable this maximum.||-
+|-|Boolean||'''fetch'''||Whether to get the content at each result URL||-
+|-|Boolean||'''fetchCached'''||Whether to visit the result URL directly or try a public web cache||-
+|-|[[HtmlNode]][]||'''preAuthClicks'''||Clicks on HTML elements prior to authentication||-
+|-|[[HtmlNode]][]||'''preSearchClicks'''||Clicks on HTML elements prior to searching||-
+|-|[[HtmlNode]][]||'''postSearchClicks'''||Clicks on HTML elements after searching||-
+|-|[[HtmlNode]][]||'''postFetchClicks'''||Clicks on HTML elements at a result page after fetching it||-
+|-|[[Credentials]]||'''credentials'''||Credentials for authentication||-
+|-|String[]||'''instances'''||IP addresses of ScreenSlicer instances||-
+|-|Integer||'''timeout'''||Page load timeout, in seconds. Defaults to 25 seconds.||-
+|-|[[Proxy]]||'''proxy'''||Proxy settings. Defaults to a local tor-socks (socks 5) connection at 9050.||-
+|-|String||'''runGuid'''||GUID assigned to any ScreenSlicer request. Defaults to a new GUID (just a random string).||-
+|-|Boolean||'''continueSession'''||Whether the browser session should be retained from prior request. Defaults to false which is generally what's advisable.||-
+|}
