@@ -1,6 +1,10 @@
-These instructions assume installation on Linux (tested on Ubuntu 14.04).
+These instructions assume installation on Ubuntu 14.04.
 
-From the ScreenSlicer directory, run the following commands (or add them to rc.local or a startup script)
+### Install the pre-requisite software
+
+`apt-get install xvfb firefox unzip openjdk-7-jre-headless torsocks`
+
+### To start ScreenSlicer, from the release directory, run the following commands (or add them to rc.local or a startup script)
 
 `iptables -A INPUT -p tcp -m tcp --dport 8000 -j ACCEPT`
 
