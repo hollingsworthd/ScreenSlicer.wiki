@@ -4,7 +4,7 @@
 |-|String||'''title'''||Title of the result as it appears on the search page||-
 |-|String||'''summary'''||Summary of the result as it appears on the search page||-
 |-|String||'''date'''||Date of the result as it appears on the search page (format: YYYY-MM-DD or YYYY-MM-DD hh:mm:ss)||-
-|-|String||'''html''||HTML fragment associated with the result||-
+|-|String||'''html'''||HTML fragment associated with the result||-
 |-|String||'''pageHtml'''||HTML of the page at the result URL||-
 |-|String||'''pageText'''||Main portion of text of the page at the result URL||-
 |}
