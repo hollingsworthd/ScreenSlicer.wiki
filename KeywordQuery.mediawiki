@@ -4,5 +4,10 @@ String '''site'''
 * URL of search page
 
 String '''keywords'''
+* Text to enter into search box
 
 String[] '''urlWhitelist'''
+* Substrings that URLs of results must contain
+
+String[] '''urlPatterns'''
+* Whether to apply the urlWhitelist and urlPatterns before analyzing the page to extract results. This generally produces a more accurate extraction.
