@@ -12,7 +12,7 @@
 |-|Boolean||'''fetchCached'''||Whether to visit the result URL directly or try a public web cache||-
 |-|String||'''formId'''||'''Required''' -- HTML element ID the the search form||-
 |-|[[HtmlNode]][]||'''formSchema'''||'''Required''' -- Schema of the search form (obtained from load-form function)||-
-|-|Map&lt;String,&nbsp;String[]&gt;||'''formModel'''||Model of the search form. The map keys are GUIDs from the formSchema, and the map values are lists of strings specifying the HTML elements' values. Except for multi-select inputs (i.e., selects or checkboxes) the list should only have one string.||-
+|-|Map&lt;String,&nbsp;String[]&gt;||'''formModel'''||Model of the search form. The map keys are GUIDs from the formSchema, and the map values are lists of strings specifying the HTML elements' values. Except for multi-select inputs (i.e., selects or checkboxes) each list should only have one string.||-
 |-|[[HtmlNode]][]||'''preAuthClicks'''||Clicks on HTML elements prior to authentication||-
 |-|[[HtmlNode]][]||'''preSearchClicks'''||Clicks on HTML elements prior to searching||-
 |-|[[HtmlNode]][]||'''postSearchClicks'''||Clicks on HTML elements after searching||-
