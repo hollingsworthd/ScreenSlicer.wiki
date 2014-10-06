@@ -6,8 +6,6 @@ _These instructions assume installation on Ubuntu 14.04._
 
 **To start ScreenSlicer, from the release directory, run the following commands (or add them to /etc/rc.local or a startup script)**
 
-`iptables -A INPUT -p tcp -m tcp --dport 8000 -j ACCEPT`
-
 `iptables -A INPUT -p tcp -m tcp --dport 8887 -j ACCEPT`
 
 `iptables -A INPUT -p tcp -m tcp --dport 8888 -j ACCEPT`
