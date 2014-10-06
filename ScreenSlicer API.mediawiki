@@ -21,4 +21,4 @@ ScreenSlicer's JSON HTTP APIs run on 127.0.0.1:8887. They're only accessibly to 
 &nbsp;
 * POST http&#58;//127.0.0.1:8887/screenslicer/'''cancel'''
 ** Request JSON: [[Cancel]]
-** Response: (HTTP 200, no content)
+** Response: (HTTP status code 200, no content)
