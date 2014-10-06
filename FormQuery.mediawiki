@@ -3,7 +3,7 @@
 !Type!!Name!!Description
 |-|String||'''site'''||'''Required''' -- URL of search page||-
 |-|String[]||'''urlWhitelist'''||Substrings that URLs of results must contain||-
-|-|String[]||'''urlPatterns'''||Regular expressions that URLs of results must match||-
+|-|String[]||'''urlPatterns'''||Regular expressions that URLs of results must match. Follows the syntax of String-escaped [http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html Java Patterns].||-
 |-|Boolean||'''proactiveUrlFiltering'''||Whether to apply the urlWhitelist and urlPatterns before analyzing the page to extract results. This generally produces a more accurate extraction.||-
 |-|[[UrlTransform]][]||'''urlTransforms'''||Converts result URLs to another format, based on regular expressions.||-
 |-|Integer||'''pages'''||Maximum number of search pages to extract, unless the results maximum has already been reached. Defaults to 1. Set to 0 or less to disable this maximum.||-
