@@ -1,7 +1,7 @@
 '''JSON Object'''
 {|
 !Type!!Name!!Description
+|-|String||'''url'''||'''Required''' -- URL to HTTP GET||-
 |-|Boolean||'''fetchCached'''||Whether to visit the result URL directly or try a public web cache||-
 |-|[[HtmlNode]][]||'''postFetchClicks'''||Clicks on HTML elements at a result page after fetching it||-
-|-|String||'''url'''||URL to HTTP GET||-
 |}
