@@ -1,7 +1,7 @@
 [https://github.com/MachinePublishers/ScreenSlicer Project Page]
 
-[https://github.com/MachinePublishers/ScreenSlicer/wiki/ScreenSlicer-overview Overview]
+[ScreenSlicer-overview Overview]
 
-[https://github.com/MachinePublishers/ScreenSlicer/wiki/ScreenSlicer-Installation Installation]
+[ScreenSlicer-Installation Installation]
 
-[https://github.com/MachinePublishers/ScreenSlicer/wiki/ScreenSlicer-API API]
+[ScreenSlicer-API API]
