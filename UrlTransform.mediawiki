@@ -1,7 +1,7 @@
 '''JSON Object'''
 {|
 !Type!!Name!!Description
-|-|String||'''regex'''||'''Required''' -- Regular expression to match against a URL. Follows the syntax of String-escaped [http://docs.oracle.com/javase/6/docs/api/java/util/regex/Pattern.html Java Patterns].||-
+|-|String||'''regex'''||'''Required''' -- Regular expression to match against a URL. Follows the syntax of String-escaped [http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html Java Patterns].||-
 |-|String||'''replacement'''||'''Required''' -- Replacement for the regex match||-
 |-|Boolean||'''replaceAll'''||Whether to replace all occurrences of the regex (i.e., a global flag for the regex)||-
 |-|Boolean||'''replaceAllRecursive'''||Whether to run the transform again on a previously transformed URL||-
