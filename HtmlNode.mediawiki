@@ -14,8 +14,8 @@
 |-|String||'''innerText'''||Text contained in an HTML node||-
 |-|String||'''innerHtml'''||HTML contained in an HTML node||-
 |-|String||'''multiple'''||Whether mutli-select is enabled (only valid for checkboxes and selects)||-
-|-|String[]||'''optionValues'''||Values of the element||-
-|-|String[]||'''optionLabels'''||Labels of the element||-
+|-|String[]||'''optionValues'''||Values of an HTML Select element||-
+|-|String[]||'''optionLabels'''||Labels of an HTML Select element||-
 |-|String||'''guid'''||GUID (a random string) for this node||-
 |-|String||'''guidName'''||GUID which can be shared (like how multiple elements can have the same name)||-
 |}
