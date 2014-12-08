@@ -1,6 +1,6 @@
 '''JSON Object'''
 {|
 !Type!!Name!!Description
-|-|String[]||'''instances'''||'''Required''' -- IP addresses of ScreenSlicer servers||-
+|-|String[]||'''instances'''||'''Required''' (unless specified in screenslicer.config) -- IP addresses of ScreenSlicer servers||-
 |-|String||'''runGuid'''||'''Required''' -- GUID of a ScreenSlicer request||-
 |}
