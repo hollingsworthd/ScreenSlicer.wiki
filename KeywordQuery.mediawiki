@@ -12,7 +12,7 @@
 |-|Boolean||'''requireResultAnchor'''||Whether results must have anchors.||-
 |-|[[HtmlNode]]||'''searchSubmitClick'''||Click to submit search.||-
 
-|-|Boolean||'''proactiveUrlFiltering'''||Whether to apply the urlWhitelist and urlPatterns before analyzing the page to extract results. This generally produces a more accurate extraction.||-
+|-|Boolean||'''proactiveUrlFiltering'''||Whether to apply the urlWhitelist and urlPatterns before analyzing the page to extract results. This generally produces a more accurate extraction. Defaults to false.||-
 |-|[[UrlTransform]][]||'''urlTransforms'''||Converts result URLs to another format, based on regular expressions.||-
 |-|Integer||'''pages'''||Maximum number of search pages to extract, unless the results maximum has already been reached. Defaults to 1. Set to 0 or less to disable this maximum.||-
 |-|Integer||'''results'''||Maximum number of results to extract, unless the pages maximum has already been reached. Defaults to 0. Set to 0 or less to disable this maximum.||-
