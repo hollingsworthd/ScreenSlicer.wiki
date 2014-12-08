@@ -15,6 +15,10 @@ ScreenSlicer's JSON HTTP APIs run on 127.0.0.1:8887. They're only accessibly to 
 ** Request JSON: [[FormLoad]]
 ** Response JSON: [[HtmlNode]][]
 &nbsp;
+* POST http&#58;//127.0.0.1:8887/screenslicer/'''expand-search-result'''
+** Request JSON: [[SearchResult]]
+** Response JSON: [[SearchResult]]
+&nbsp;
 * POST http&#58;//127.0.0.1:8887/screenslicer/'''fetch'''
 ** Request JSON: [[Fetch]]
 ** Response Text/Plain: cleaned HTML
