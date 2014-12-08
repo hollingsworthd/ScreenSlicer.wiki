@@ -8,4 +8,5 @@
 |-|String||'''html'''||HTML fragment associated with the result||-
 |-|String||'''pageHtml'''||HTML of the page at the result URL||-
 |-|String||'''pageText'''||Main portion of text of the page at the result URL||-
+|-|String||'''key'''||Key for this SearchResult when collapsing is enabled.||-
 |}
