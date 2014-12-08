@@ -10,6 +10,7 @@
 |-|String||'''type'''||HTML element type attribute (e.g., "text" for &lt;input type="text"&gt;)||-
 |-|String||'''value'''||HTML element value attribute||-
 |-|String||'''title'''||HTML element title attribute||-
+|-|String||'''alt'''||HTML element alt attribute||-
 |-|String||'''href'''||HTML element HREF attribute (e.g., HREFs on an anchor)||-
 |-|String[]||'''classes'''||CSS class names listed in the class attribute of an HTML element||-
 |-|String||'''innerText'''||Text contained in an HTML node||-
