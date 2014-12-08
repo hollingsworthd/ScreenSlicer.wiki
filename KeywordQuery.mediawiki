@@ -9,7 +9,7 @@
 |-|[[HtmlNode]][]||'''urlMatchNodes'''||HtmlNodes that result URL nodes must match.||-
 |-|[[HtmlNode]]||'''matchParent'''||Override to specify a particular type of node that's a parent of result nodes to extract.||-
 |-|[[HtmlNode]]||'''matchResult'''||Override to specify a particular type of node that's a result node to extract.||-
-|-|Boolean||'''requireResultAnchor'''||Whether results must have anchors.||-
+|-|Boolean||'''requireResultAnchor'''||Whether results must have anchors. Defaults to true.||-
 |-|[[HtmlNode]]||'''searchSubmitClick'''||Click to submit search.||-
 
 |-|Boolean||'''proactiveUrlFiltering'''||Whether to apply the urlWhitelist and urlPatterns before analyzing the page to extract results. This generally produces a more accurate extraction. Defaults to false.||-
