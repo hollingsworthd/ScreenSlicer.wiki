@@ -2,9 +2,9 @@
 {|
 !Type!!Name!!Description
 |-|String||'''url'''||'''Required''' -- URL to HTTP GET||-
+|-|String[]||'''instances'''||'''Required''' (unless specified in screenslicer.config) -- IP addresses of ScreenSlicer servers||-
 |-|Boolean||'''fetchCached'''||Whether to visit the result URL directly or try a public web cache||-
 |-|[[HtmlNode]][]||'''postFetchClicks'''||Clicks on HTML elements at a result page after fetching it||-
-|-|String[]||'''instances'''||'''Required''' -- IP addresses of ScreenSlicer servers||-
 |-|Integer||'''timeout'''||Page load timeout, in seconds. Defaults to 25 seconds.||-
 |-|[[Proxy]]||'''proxy'''||Proxy settings. Defaults to a local tor-socks (socks 5) connection at 9050.||-
 |-|[[Proxy]][]||'''proxies'''||Proxy settings. Allows multiple proxies. If proxy types overlap, then one is pseudo-randomly chosen. Defaults to null.||-
