@@ -1,10 +1,10 @@
 '''JSON Object'''
 {|
 !Type!!Name!!Description
-|-|String||'''site'''||'''Required''' -- URL of search page||-
-|-|String||'''keywords'''||'''Required''' -- Text to enter into search box||-
-|-|String[]||'''instances'''||'''Required''' (unless specified in screenslicer.config) -- IP addresses of ScreenSlicer servers||-
-|-|String[]||'''urlWhitelist'''||Substrings that URLs of results must contain||-
+|-|String||'''site'''||'''Required''' -- URL of search page.||-
+|-|String||'''keywords'''||Text to enter into search box.||-
+|-|String[]||'''instances'''||'''Required''' (unless specified in screenslicer.config) -- IP addresses of ScreenSlicer servers.||-
+|-|String[]||'''urlWhitelist'''||Substrings that URLs of results must contain.||-
 |-|String[]||'''urlPatterns'''||Regular expressions that URLs of results must match. Follows the syntax of String-escaped [http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html Java Patterns].||-
 |-|[[HtmlNode]][]||'''urlMatchNodes'''||HtmlNodes that result URL nodes must match.||-
 |-|[[HtmlNode]]||'''matchParent'''||Override to specify a particular type of node that's a parent of result nodes to extract.||-
@@ -25,7 +25,7 @@
 |-|[[HtmlNode]][]||'''postSearchClicks'''||Clicks on HTML elements after searching.||-
 |-|[[HtmlNode]][]||'''postFetchClicks'''||Clicks on HTML elements at a result page after fetching it.||-
 |-|[[HtmlNode]][]||'''proceedClicks'''||Clicks on HTML elements to get successive pages of results.||-
-|-|[[Credentials]]||'''credentials'''||Credentials for authentication||-
+|-|[[Credentials]]||'''credentials'''||Credentials for authentication.||-
 |-|Integer||'''timeout'''||Page load timeout, in seconds. Defaults to 25 seconds.||-
 |-|Boolean||'''throttle'''||Whether to throttle requests. Defaults to true.||-
 |-|[[Proxy]]||'''proxy'''||Proxy settings. Defaults to a local tor-socks (socks 5) connection at 9050.||-
