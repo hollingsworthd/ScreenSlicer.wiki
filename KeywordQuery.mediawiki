@@ -3,7 +3,7 @@
 !Type!!Name!!Description
 |-|String||'''site'''||'''Required''' -- URL of search page||-
 |-|String||'''keywords'''||'''Required''' -- Text to enter into search box||-
-|-|String[]||'''instances'''||'''Required (unless specified in screenslicer.config)''' -- IP addresses of ScreenSlicer servers||-
+|-|String[]||'''instances'''||'''Required''' (unless specified in screenslicer.config) -- IP addresses of ScreenSlicer servers||-
 |-|String[]||'''urlWhitelist'''||Substrings that URLs of results must contain||-
 |-|String[]||'''urlPatterns'''||Regular expressions that URLs of results must match. Follows the syntax of String-escaped [http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html Java Patterns].||-
 |-|Boolean||'''proactiveUrlFiltering'''||Whether to apply the urlWhitelist and urlPatterns before analyzing the page to extract results. This generally produces a more accurate extraction.||-
