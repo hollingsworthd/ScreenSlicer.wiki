@@ -3,10 +3,10 @@
 !Type!!Name!!Description
 |-|String||'''site'''||'''Required''' -- URL of search page||-
 |-|String||'''formId'''||'''Required''' -- HTML element ID the the search form||-
+|-|String[]||'''instances'''||'''Required''' (unless specified in screenslicer.config) -- IP addresses of ScreenSlicer servers||-
 |-|[[HtmlNode]][]||'''preAuthClicks'''||Clicks on HTML elements prior to authentication||-
 |-|[[HtmlNode]][]||'''preSearchClicks'''||Clicks on HTML elements prior to searching||-
 |-|[[Credentials]]||'''credentials'''||Credentials for authentication||-
-|-|String[]||'''instances'''||'''Required''' -- IP addresses of ScreenSlicer servers||-
 |-|Integer||'''timeout'''||Page load timeout, in seconds. Defaults to 25 seconds.||-
 |-|[[Proxy]]||'''proxy'''||Proxy settings. Defaults to a local tor-socks (socks 5) connection at 9050.||-
 |-|[[Proxy]][]||'''proxies'''||Proxy settings. Allows multiple proxies. If proxy types overlap, then one is pseudo-randomly chosen. Defaults to null.||-
