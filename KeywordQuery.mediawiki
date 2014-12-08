@@ -2,8 +2,8 @@
 {|
 !Type!!Name!!Description
 |-|String||'''site'''||'''Required''' -- URL of search page.||-
-|-|String||'''keywords'''||Text to enter into search box.||-
 |-|String[]||'''instances'''||'''Required''' (unless specified in screenslicer.config) -- IP addresses of ScreenSlicer servers.||-
+|-|String||'''keywords'''||Text to enter into search box.||-
 |-|String[]||'''urlWhitelist'''||Substrings that URLs of results must contain.||-
 |-|String[]||'''urlPatterns'''||Regular expressions that URLs of results must match. Follows the syntax of String-escaped [http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html Java Patterns].||-
 |-|[[HtmlNode]][]||'''urlMatchNodes'''||HtmlNodes that result URL nodes must match.||-
