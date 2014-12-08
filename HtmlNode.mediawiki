@@ -2,6 +2,7 @@
 {|
 !Type!!Name!!Description
 |-|Boolean||'''longRequest'''||Whether actions on this node should be followed by a long delay. Useful for AJAX apps, such as with a search button that does an asynchonous post.||-
+|-|String||'''httpGet'''||Specifies a URL to HTTP GET directly, instead of a DOM element.||-
 |-|String||'''tagName'''||HTML tag name (e.g., select, button, form, a)||-
 |-|String||'''id'''||HTML element ID attribute||-
 |-|String||'''name'''||HTML element name attribute||-
@@ -18,4 +19,6 @@
 |-|String[]||'''optionLabels'''||Option labels of an HTML Select element||-
 |-|String||'''guid'''||GUID (a random string) for this node||-
 |-|String||'''guidName'''||GUID which can be shared (like how multiple elements can have the same name)||-
+|-|Boolean||'''fuzzy'''||   * Whether the HtmlNode parameters are hints (fuzzy == true) or whether they specify a precise values (fuzzy == false). Defaults to false. Regardless of this value, HREFs will be canonicalized to avoid insignificant differences in domain/protocol/path.||-
+|-|Boolean||'''any'''||Whether the HtmlNodes parameters must all be matched (any == false) or whether any single one must match (any == true). Defaults to true.||-
 |}
