@@ -2,7 +2,7 @@ Stable binaries which follow [semantic versioning](http://semver.org/) are avail
 
 The master branch is normally usable but may introduce untested features and APIs which will be removed at the next release. But each release is tagged in the source tree if you want to build a stable version.
 
-Currently there are no build scripts and no dependency management tool is used. Binary dependencies are in <project root>/common/lib.
+Currently there are no build scripts and no dependency management tool is used. Binary dependencies are in &lt;project root&gt;/common/lib.
 
 The recommended way to build ScreenSlicer is to clone:
 * https://github.com/MachinePublishers/ScreenSlicer.git
